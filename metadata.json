@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Bank — Smart Digital Banking & Notification System",
+  "description": "Educational digital banking simulation and Java OOP Module 4 case study demonstrating exception handling, multithreading, synchronized account operations, and real-time notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
